@@ -110,6 +110,7 @@ ROOMS.forEach((r) => {
     <div class="room-media">
       <img src="${r.image}" alt="${r.name}" loading="lazy">
       ${r.badge ? `<span class="room-badge">${r.badge}</span>` : ""}
+      <button type="button" class="room-tour" data-tour="${r.id}">360° Tour</button>
     </div>
     <div class="room-body">
       <h3>${r.name}</h3>

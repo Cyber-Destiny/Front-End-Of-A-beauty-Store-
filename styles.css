@@ -391,3 +391,58 @@ section { position: relative; }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Virtual tours ---------- */
+.tours { background: var(--ink); padding: 110px 0; }
+.tours h2 { color: var(--white); }
+.tours .section-aside { color: #aab3bb; }
+.tour-tabs { display: flex; gap: 10px; margin-bottom: 20px; overflow-x: auto; scrollbar-width: none; }
+.tour-tabs::-webkit-scrollbar { display: none; }
+.tour-tabs button {
+  flex: none; padding: 14px 24px; border: 1px solid rgba(255,255,255,.22); color: #c9d0d6;
+  font-size: .76rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; transition: all .3s var(--ease);
+}
+.tour-tabs button:hover { border-color: var(--gold); color: var(--white); }
+.tour-tabs button.is-active { background: var(--gold); border-color: var(--gold); color: var(--white); }
+.tour-layout { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(280px, 1fr); gap: 0; background: var(--ink-soft); }
+.tour-stage { position: relative; aspect-ratio: 16 / 10; min-height: 360px; background: #0a131c; }
+.tour-viewer { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tour-viewer.pnlm-container { background: #0a131c; font-family: var(--sans); }
+.tour-loading {
+  position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; background: #0a131c;
+  color: #e9cf9a; font-family: var(--serif); font-style: italic; font-size: 1.5rem;
+}
+.tour-loading[hidden] { display: none; }
+.tour-scenes { position: absolute; z-index: 4; left: 16px; bottom: 16px; display: flex; gap: 6px; }
+.tour-scenes button {
+  padding: 10px 16px; background: rgba(8,14,22,.72); color: var(--white); backdrop-filter: blur(4px);
+  font-size: .7rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; transition: background .3s;
+}
+.tour-scenes button.is-active { background: var(--gold); }
+.tour-hint {
+  position: absolute; z-index: 4; right: 16px; bottom: 16px; margin: 0; padding: 10px 14px; pointer-events: none;
+  background: rgba(8,14,22,.72); color: #e9cf9a; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase;
+}
+.tour-info { padding: 40px 36px; color: #c9d0d6; display: flex; flex-direction: column; }
+.tour-info h3 { color: var(--white); font-size: 2.1rem; margin-bottom: 14px; }
+.tour-info p { font-size: .98rem; }
+.tour-info .room-feats { color: #c9d0d6; }
+.tour-info .room-price { margin-top: auto; padding: 22px 0; border-top: 1px solid rgba(255,255,255,.14); }
+.tour-info .room-price strong { color: var(--white); }
+.tour-info .room-price small, .tour-info .room-price span { color: #aab3bb; }
+.pnlm-hotspot-base.pnlm-scene { background: var(--gold); border: 3px solid #fff; border-radius: 50%; width: 30px; height: 30px; box-shadow: 0 0 0 8px rgba(184,144,74,.35); }
+.room-tour {
+  position: absolute; right: 18px; bottom: 18px; padding: 9px 14px; background: rgba(8,14,22,.78); color: var(--white);
+  font-size: .68rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; transition: background .3s;
+}
+.room-tour:hover { background: var(--gold); }
+
+@media (max-width: 1240px) and (min-width: 1101px) { .main-nav { gap: 20px; } .header-phone { display: none; } }
+@media (max-width: 1100px) { .tour-layout { grid-template-columns: 1fr; } }
+@media (max-width: 820px) {
+  .tours { padding: 76px 0; }
+  .tour-stage { aspect-ratio: 4 / 3.6; min-height: 0; }
+  .tour-info { padding: 28px 22px; }
+  .tour-hint { display: none; }
+}
+.tour-viewer .pnlm-panorama-info { display: none !important; }

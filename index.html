@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/pannellum.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -29,6 +30,7 @@
 
       <nav class="main-nav" id="nav" aria-label="Main">
         <a href="#stay">Stay</a>
+        <a href="#tours">Virtual Tour</a>
         <a href="#dine">Dine</a>
         <a href="#experiences">Experiences</a>
         <a href="#offers">Offers</a>
@@ -131,6 +133,29 @@
         </div>
       </div>
       <div class="rooms-track" id="roomsTrack" tabindex="0" aria-label="Rooms and suites"></div>
+    </section>
+
+    <!-- ============ VIRTUAL TOURS ============ -->
+    <section class="tours" id="tours">
+      <div class="container section-head reveal">
+        <div>
+          <p class="eyebrow">Virtual Tour</p>
+          <h2>Step inside before you book</h2>
+        </div>
+        <p class="section-aside">Choose a room, then drag to look around. Tap the door marker to walk into the bathroom.</p>
+      </div>
+      <div class="container reveal">
+        <div class="tour-tabs" id="tourTabs" role="tablist" aria-label="Choose a room to tour"></div>
+        <div class="tour-layout">
+          <div class="tour-stage">
+            <div id="tourViewer" class="tour-viewer" aria-label="360 degree room view"></div>
+            <div class="tour-loading" id="tourLoading">Preparing your tour…</div>
+            <div class="tour-scenes" id="tourScenes"></div>
+            <p class="tour-hint">Drag to look around</p>
+          </div>
+          <aside class="tour-info" id="tourInfo" aria-live="polite"></aside>
+        </div>
+      </div>
     </section>
 
     <!-- ============ DINE ============ -->
@@ -340,6 +365,7 @@
         <a href="#stay">Rooms &amp; Suites</a>
         <a href="#dine">Dining</a>
         <a href="#experiences">Experiences</a>
+        <a href="#tours">Virtual Tour</a>
         <a href="#gallery">Gallery</a>
       </div>
       <div>
@@ -386,6 +412,8 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="vendor/pannellum.js"></script>
   <script src="script.js"></script>
+  <script src="tour.js"></script>
 </body>
 </html>
