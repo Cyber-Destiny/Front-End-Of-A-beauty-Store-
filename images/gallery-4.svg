@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder: Gallery — pool">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f4656"/><stop offset=".55" stop-color="#48a0a8"/><stop offset="1" stop-color="#eaf0da"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="300" cy="432" r="342" fill="url(#s)"/>
+<path d="M0 900 L0 558 Q100 517 200 557 Q300 516 400 536 Q500 610 600 535 Q700 587 800 555 Q900 499 1000 577 Q1100 545 1200 582 L1200 900 Z" fill="#0f4656" opacity=".35"/>
+<path d="M0 900 L0 666 Q100 695 200 681 Q300 707 400 687 Q500 626 600 674 Q700 635 800 653 Q900 714 1000 644 Q1100 685 1200 656 L1200 900 Z" fill="#0f4656" opacity=".5"/>
+<path d="M0 900 L0 783 Q100 759 200 795 Q300 813 400 796 Q500 799 600 785 Q700 749 800 772 Q900 776 1000 769 Q1100 819 1200 779 L1200 900 Z" fill="#0f4656" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="423" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Gallery — pool</text>
+<text x="600" y="463" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

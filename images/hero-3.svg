@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200" role="img" aria-label="Placeholder: Lobby &amp; reception">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a12"/><stop offset=".55" stop-color="#7a4a2a"/><stop offset="1" stop-color="#e6c58e"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe6b8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe6b8" stop-opacity="0"/></radialGradient></defs>
+<rect width="2000" height="1200" fill="url(#g)"/>
+<circle cx="900" cy="576" r="456" fill="url(#s)"/>
+<path d="M0 1200 L0 744 Q167 660 333 711 Q500 754 667 731 Q833 825 1000 763 Q1167 713 1333 778 Q1500 670 1667 761 Q1833 794 2000 729 L2000 1200 Z" fill="#2a1a12" opacity=".35"/>
+<path d="M0 1200 L0 888 Q167 959 333 905 Q500 890 667 877 Q833 816 1000 860 Q1167 905 1333 868 Q1500 955 1667 895 Q1833 854 2000 915 L2000 1200 Z" fill="#2a1a12" opacity=".5"/>
+<path d="M0 1200 L0 1044 Q167 1050 333 1052 Q500 1090 667 1033 Q833 1026 1000 1025 Q1167 1002 1333 1034 Q1500 1073 1667 1052 Q1833 1078 2000 1063 L2000 1200 Z" fill="#2a1a12" opacity=".7"/>
+<text x="60" y="240" font-size="23.099999999999998" letter-spacing="6.6000000000000005" opacity=".55" fill="#fff" font-family="Arial, sans-serif">PLACEHOLDER · LOBBY &amp; RECEPTION</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Placeholder: Weekend offer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3a4a"/><stop offset=".55" stop-color="#5a8a9c"/><stop offset="1" stop-color="#f0dcb4"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="700" fill="url(#g)"/>
+<circle cx="650" cy="336" r="266" fill="url(#s)"/>
+<path d="M0 700 L0 434 Q83 393 167 454 Q250 413 333 443 Q417 481 500 424 Q583 443 667 414 Q750 385 833 422 Q917 437 1000 441 L1000 700 Z" fill="#1d3a4a" opacity=".35"/>
+<path d="M0 700 L0 518 Q83 550 167 507 Q250 541 333 522 Q417 480 500 534 Q583 504 667 531 Q750 559 833 516 Q917 521 1000 503 L1000 700 Z" fill="#1d3a4a" opacity=".5"/>
+<path d="M0 700 L0 609 Q83 597 167 603 Q250 636 333 614 Q417 614 500 620 Q583 581 667 616 Q750 611 833 605 Q917 636 1000 598 L1000 700 Z" fill="#1d3a4a" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="500" y="329" text-anchor="middle" font-size="37.400000000000006" opacity=".92" font-style="italic">Weekend offer</text>
+<text x="500" y="363" text-anchor="middle" font-size="14.45" letter-spacing="4.25" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

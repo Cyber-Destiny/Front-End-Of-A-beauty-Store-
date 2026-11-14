@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200" role="img" aria-label="Placeholder: Hotel exterior at dusk">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d33"/><stop offset=".55" stop-color="#3b4a6b"/><stop offset="1" stop-color="#e0a45e"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient></defs>
+<rect width="2000" height="1200" fill="url(#g)"/>
+<circle cx="500" cy="576" r="456" fill="url(#s)"/>
+<path d="M0 1200 L0 744 Q167 780 333 769 Q500 664 667 739 Q833 729 1000 713 Q1167 828 1333 716 Q1500 738 1667 745 Q1833 662 2000 773 L2000 1200 Z" fill="#0b1d33" opacity=".35"/>
+<path d="M0 1200 L0 888 Q167 848 333 886 Q500 953 667 911 Q833 911 1000 915 Q1167 817 1333 894 Q1500 883 1667 868 Q1833 960 2000 860 L2000 1200 Z" fill="#0b1d33" opacity=".5"/>
+<path d="M0 1200 L0 1044 Q167 998 333 1047 Q500 1036 667 1061 Q833 1092 1000 1060 Q1167 1040 1333 1044 Q1500 997 1667 1028 Q1833 1060 2000 1026 L2000 1200 Z" fill="#0b1d33" opacity=".7"/>
+<text x="60" y="240" font-size="23.099999999999998" letter-spacing="6.6000000000000005" opacity=".55" fill="#fff" font-family="Arial, sans-serif">PLACEHOLDER · HOTEL EXTERIOR AT DUSK</text>
+</svg>

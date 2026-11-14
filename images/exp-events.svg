@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" width="1200" height="1400" role="img" aria-label="Placeholder: Event hall">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2338"/><stop offset=".55" stop-color="#6b5a86"/><stop offset="1" stop-color="#ecd3a4"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="1400" fill="url(#g)"/>
+<circle cx="300" cy="672" r="532" fill="url(#s)"/>
+<path d="M0 1400 L0 868 Q100 881 200 884 Q300 963 400 846 Q500 831 600 829 Q700 783 800 848 Q900 927 1000 885 Q1100 938 1200 907 L1200 1400 Z" fill="#2c2338" opacity=".35"/>
+<path d="M0 1400 L0 1036 Q100 1037 200 1048 Q300 953 400 1069 Q500 1057 600 1060 Q700 1114 800 1029 Q900 995 1000 1005 Q1100 969 1200 1009 L1200 1400 Z" fill="#2c2338" opacity=".5"/>
+<path d="M0 1400 L0 1218 Q100 1272 200 1230 Q300 1196 400 1240 Q500 1170 600 1230 Q700 1253 800 1209 Q900 1257 1000 1196 Q1100 1173 1200 1203 L1200 1400 Z" fill="#2c2338" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="658" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Event hall</text>
+<text x="600" y="698" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

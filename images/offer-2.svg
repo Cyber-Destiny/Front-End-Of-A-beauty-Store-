@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Placeholder: Graduation offer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c2f1c"/><stop offset=".55" stop-color="#9c7a44"/><stop offset="1" stop-color="#f4e4bc"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="700" fill="url(#g)"/>
+<circle cx="500" cy="336" r="266" fill="url(#s)"/>
+<path d="M0 700 L0 434 Q83 389 167 438 Q250 460 333 420 Q417 472 500 415 Q583 399 667 428 Q750 405 833 446 Q917 477 1000 454 L1000 700 Z" fill="#3c2f1c" opacity=".35"/>
+<path d="M0 700 L0 518 Q83 558 167 527 Q250 501 333 535 Q417 482 500 527 Q583 544 667 511 Q750 547 833 501 Q917 484 1000 507 L1000 700 Z" fill="#3c2f1c" opacity=".5"/>
+<path d="M0 700 L0 609 Q83 624 167 617 Q250 630 333 620 Q417 588 500 613 Q583 593 667 602 Q750 634 833 598 Q917 619 1000 604 L1000 700 Z" fill="#3c2f1c" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="500" y="329" text-anchor="middle" font-size="37.400000000000006" opacity=".92" font-style="italic">Graduation offer</text>
+<text x="500" y="363" text-anchor="middle" font-size="14.45" letter-spacing="4.25" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

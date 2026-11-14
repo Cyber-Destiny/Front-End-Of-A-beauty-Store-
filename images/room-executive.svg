@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder: Executive Suite">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2f3f"/><stop offset=".55" stop-color="#5d7a8c"/><stop offset="1" stop-color="#e8d8b8"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="600" cy="432" r="342" fill="url(#s)"/>
+<path d="M0 900 L0 558 Q100 620 200 573 Q300 560 400 549 Q500 495 600 533 Q700 573 800 541 Q900 617 1000 564 Q1100 528 1200 582 L1200 900 Z" fill="#1f2f3f" opacity=".35"/>
+<path d="M0 900 L0 666 Q100 614 200 669 Q300 657 400 686 Q500 720 600 684 Q700 661 800 666 Q900 613 1000 648 Q1100 685 1200 646 L1200 900 Z" fill="#1f2f3f" opacity=".5"/>
+<path d="M0 900 L0 783 Q100 783 200 788 Q300 747 400 797 Q500 792 600 793 Q700 816 800 780 Q900 765 1000 770 Q1100 754 1200 771 L1200 900 Z" fill="#1f2f3f" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="423" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Executive Suite</text>
+<text x="600" y="463" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

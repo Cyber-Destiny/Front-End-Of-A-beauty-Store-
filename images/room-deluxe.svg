@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder: Deluxe Room">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3a2c"/><stop offset=".55" stop-color="#a8845c"/><stop offset="1" stop-color="#f0e2c8"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="780" cy="432" r="342" fill="url(#s)"/>
+<path d="M0 900 L0 558 Q100 584 200 582 Q300 612 400 578 Q500 519 600 556 Q700 514 800 536 Q900 609 1000 536 Q1100 589 1200 556 L1200 900 Z" fill="#4a3a2c" opacity=".35"/>
+<path d="M0 900 L0 666 Q100 651 200 646 Q300 616 400 662 Q500 693 600 682 Q700 709 800 687 Q900 628 1000 673 Q1100 633 1200 652 L1200 900 Z" fill="#4a3a2c" opacity=".5"/>
+<path d="M0 900 L0 783 Q100 813 200 771 Q300 760 400 784 Q500 758 600 795 Q700 812 800 796 Q900 800 1000 784 Q1100 749 1200 772 L1200 900 Z" fill="#4a3a2c" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="423" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Deluxe Room</text>
+<text x="600" y="463" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

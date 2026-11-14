@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" width="1200" height="1400" role="img" aria-label="Placeholder: Gym &amp; wellness">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33403f"/><stop offset=".55" stop-color="#7f9c97"/><stop offset="1" stop-color="#efe6d2"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="1400" fill="url(#g)"/>
+<circle cx="540" cy="672" r="532" fill="url(#s)"/>
+<path d="M0 1400 L0 868 Q100 951 200 836 Q300 805 400 870 Q500 801 600 902 Q700 948 800 903 Q900 914 1000 872 Q1100 776 1200 837 L1200 1400 Z" fill="#33403f" opacity=".35"/>
+<path d="M0 1400 L0 1036 Q100 959 200 1042 Q300 1080 400 1012 Q500 1101 600 1003 Q700 975 800 1025 Q900 986 1000 1057 Q1100 1110 1200 1069 L1200 1400 Z" fill="#33403f" opacity=".5"/>
+<path d="M0 1400 L0 1218 Q100 1182 200 1217 Q300 1181 400 1199 Q500 1264 600 1198 Q700 1244 800 1215 Q900 1165 1000 1235 Q1100 1206 1200 1239 L1200 1400 Z" fill="#33403f" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="658" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Gym &amp; wellness</text>
+<text x="600" y="698" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

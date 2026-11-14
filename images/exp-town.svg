@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" width="1200" height="1400" role="img" aria-label="Placeholder: Omu-Aran town &amp; hills">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27402f"/><stop offset=".55" stop-color="#6f9a6a"/><stop offset="1" stop-color="#f1e3b4"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="1400" fill="url(#g)"/>
+<circle cx="720" cy="672" r="532" fill="url(#s)"/>
+<path d="M0 1400 L0 868 Q100 957 200 837 Q300 898 400 831 Q500 772 600 858 Q700 863 800 895 Q900 966 1000 907 Q1100 848 1200 883 L1200 1400 Z" fill="#27402f" opacity=".35"/>
+<path d="M0 1400 L0 1036 Q100 966 200 1069 Q300 999 400 1052 Q500 1116 600 1020 Q700 1052 800 1002 Q900 952 1000 1016 Q1100 1042 1200 1048 L1200 1400 Z" fill="#27402f" opacity=".5"/>
+<path d="M0 1400 L0 1218 Q100 1234 200 1239 Q300 1163 400 1224 Q500 1216 600 1203 Q700 1274 800 1196 Q900 1205 1000 1209 Q1100 1165 1200 1230 L1200 1400 Z" fill="#27402f" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="658" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Omu-Aran town &amp; hills</text>
+<text x="600" y="698" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

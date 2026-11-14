@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divine Grace Hotel | Omu-Aran, Kwara State</title>
+  <meta name="description" content="Divine Grace Hotel, Omu-Aran — rooms and suites, dining, events and warm Kwara hospitality. Book direct for the best rate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="Divine Grace Hotel home">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M20 7c4 5 6 9 6 13a6 6 0 0 1-12 0c0-4 2-8 6-13z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M9 24c4 0 8 2 11 7 3-5 7-7 11-7" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">
+          <strong>Divine Grace</strong>
+          <small>Hotel · Omu-Aran</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="nav" aria-label="Main">
+        <a href="#stay">Stay</a>
+        <a href="#dine">Dine</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#offers">Offers</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="header-phone" data-phone-link>Call us</a>
+        <a href="#booking" class="btn btn-gold">Book Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide is-active" style="background-image:url('images/hero-1.svg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-2.svg')"></div>
+        <div class="hero-slide" style="background-image:url('images/hero-3.svg')"></div>
+      </div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Omu-Aran · Kwara State · Nigeria</p>
+        <h1>Where every stay<br><em>is touched by grace</em></h1>
+        <p class="hero-sub">Restful rooms, generous tables and genuine Kwara hospitality — in the heart of Omu-Aran.</p>
+        <div class="hero-cta">
+          <a href="#stay" class="btn btn-light">Explore Rooms</a>
+          <a href="#experiences" class="btn btn-ghost">Discover the Hotel</a>
+        </div>
+      </div>
+
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero slides"></div>
+      <a href="#booking" class="scroll-cue" aria-label="Scroll to booking"><span></span></a>
+    </section>
+
+    <!-- ============ BOOKING BAR ============ -->
+    <section class="booking" id="booking" aria-label="Check availability">
+      <form class="booking-bar" id="bookingForm" novalidate>
+        <label class="field">
+          <span>Check-in</span>
+          <input type="date" id="checkin" name="checkin" required>
+        </label>
+        <label class="field">
+          <span>Check-out</span>
+          <input type="date" id="checkout" name="checkout" required>
+        </label>
+        <label class="field">
+          <span>Guests</span>
+          <select id="guests" name="guests">
+            <option value="1">1 Adult</option>
+            <option value="2" selected>2 Adults</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Room</span>
+          <select id="roomType" name="room"></select>
+        </label>
+        <button type="submit" class="btn btn-gold btn-block">Check Availability</button>
+      </form>
+      <p class="booking-note">Best rate guaranteed when you book direct · Pay at the hotel · Free cancellation up to 24 hours before arrival</p>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="intro container reveal">
+      <p class="eyebrow">Welcome to Divine Grace</p>
+      <h2>A calm address in a town that<br>welcomes the world</h2>
+      <p class="lead">
+        Omu-Aran draws families, scholars and travellers from across Nigeria — and Divine Grace is where they
+        come to rest. Step off the road into cool, quiet rooms, a kitchen that cooks the way home does, and a
+        team that remembers your name.
+      </p>
+      <ul class="pillars">
+        <li><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><strong>24-hour power</strong><span>Uninterrupted, day and night</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg><strong>Fast Wi-Fi</strong><span>Free in every room</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.700 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><strong>Secure grounds</strong><span>Gated parking &amp; CCTV</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 3v8a3 3 0 0 0 6 0V3M7 3v19M17 3c-2 2-3 5-3 8h3v11"/></svg><strong>All-day dining</strong><span>Local &amp; continental</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ STAY ============ -->
+    <section class="stay" id="stay">
+      <div class="container section-head reveal">
+        <div>
+          <p class="eyebrow">Stay</p>
+          <h2>Rooms &amp; Suites</h2>
+        </div>
+        <div class="carousel-nav">
+          <button type="button" id="roomsPrev" aria-label="Previous rooms">&#8592;</button>
+          <button type="button" id="roomsNext" aria-label="Next rooms">&#8594;</button>
+        </div>
+      </div>
+      <div class="rooms-track" id="roomsTrack" tabindex="0" aria-label="Rooms and suites"></div>
+    </section>
+
+    <!-- ============ DINE ============ -->
+    <section class="dine" id="dine">
+      <div class="container">
+        <div class="split reveal">
+          <div class="split-media"><img src="images/dine-restaurant.svg" alt="The Grace Table restaurant" loading="lazy"></div>
+          <div class="split-body">
+            <p class="eyebrow">Dine</p>
+            <h2>The Grace Table</h2>
+            <p>Amala and gbegiri done properly. Smoky jollof, peppered goat meat, fresh fish — and a continental
+              menu for when you want something familiar. Breakfast is included with every room.</p>
+            <ul class="meta">
+              <li><strong>Breakfast</strong> 6:30am – 10:30am</li>
+              <li><strong>All-day dining</strong> 11:00am – 10:00pm</li>
+            </ul>
+            <a href="#contact" class="link-arrow">Reserve a table</a>
+          </div>
+        </div>
+
+        <div class="split split-reverse reveal">
+          <div class="split-media"><img src="images/dine-lounge.svg" alt="The Terrace lounge and bar" loading="lazy"></div>
+          <div class="split-body">
+            <p class="eyebrow">Unwind</p>
+            <h2>The Terrace Lounge</h2>
+            <p>Evenings in Omu-Aran are cool and unhurried. Settle in with palm wine, chapman or something
+              stronger, small chops from the grill, and football on the big screen.</p>
+            <ul class="meta">
+              <li><strong>Open daily</strong> 4:00pm – midnight</li>
+              <li><strong>Live music</strong> Friday &amp; Saturday</li>
+            </ul>
+            <a href="#contact" class="link-arrow">See the menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCES ============ -->
+    <section class="experiences" id="experiences">
+      <div class="container section-head reveal">
+        <div>
+          <p class="eyebrow">Experiences</p>
+          <h2>More than a place to sleep</h2>
+        </div>
+        <p class="section-aside">From a morning swim to a hall that holds your whole family — everything is a short walk from your room.</p>
+      </div>
+      <div class="container exp-grid reveal">
+        <a class="exp-card" href="#contact">
+          <img src="images/exp-pool.svg" alt="Swimming pool" loading="lazy">
+          <div><h3>Pool &amp; Poolside</h3><p>Cool off, or simply sit beside it</p></div>
+        </a>
+        <a class="exp-card" href="#events">
+          <img src="images/exp-events.svg" alt="Event hall" loading="lazy">
+          <div><h3>Halls &amp; Meetings</h3><p>Conferences, receptions, reunions</p></div>
+        </a>
+        <a class="exp-card" href="#contact">
+          <img src="images/exp-wellness.svg" alt="Gym and wellness" loading="lazy">
+          <div><h3>Gym &amp; Wellness</h3><p>Keep your routine on the road</p></div>
+        </a>
+        <a class="exp-card" href="#contact">
+          <img src="images/exp-town.svg" alt="Omu-Aran town and hills" loading="lazy">
+          <div><h3>Discover Omu-Aran</h3><p>Hills, markets and campus visits</p></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ OFFERS ============ -->
+    <section class="offers" id="offers">
+      <div class="container section-head reveal">
+        <div>
+          <p class="eyebrow">Offers</p>
+          <h2>Reasons to stay a little longer</h2>
+        </div>
+      </div>
+      <div class="container offer-grid reveal">
+        <article class="offer-card">
+          <img src="images/offer-1.svg" alt="" loading="lazy">
+          <div class="offer-body">
+            <span class="tag">Weekends</span>
+            <h3>Weekend of Grace</h3>
+            <p>Two nights, breakfast for two, late 2pm check-out and a welcome drink at The Terrace.</p>
+            <button type="button" class="link-arrow" data-book="deluxe">Book this offer</button>
+          </div>
+        </article>
+        <article class="offer-card">
+          <img src="images/offer-2.svg" alt="" loading="lazy">
+          <div class="offer-body">
+            <span class="tag">Families</span>
+            <h3>Convocation &amp; Visiting Days</h3>
+            <p>In town for a graduation or campus visit? Family rooms, early breakfast and transport on request.</p>
+            <button type="button" class="link-arrow" data-book="executive">Book this offer</button>
+          </div>
+        </article>
+        <article class="offer-card">
+          <img src="images/offer-3.svg" alt="" loading="lazy">
+          <div class="offer-body">
+            <span class="tag">Long stay</span>
+            <h3>Stay 5, Pay 4</h3>
+            <p>Working in Kwara for a while? Your fifth night is on us, with laundry included.</p>
+            <button type="button" class="link-arrow" data-book="standard">Book this offer</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section class="events" id="events" style="background-image:url('images/events.svg')">
+      <div class="events-shade"></div>
+      <div class="container events-content reveal">
+        <p class="eyebrow">Weddings &amp; Events</p>
+        <h2>Your day, gracefully done</h2>
+        <p>Traditional engagements, white weddings, birthdays, conferences and retreats — with halls for 30 to 500
+          guests, in-house catering and rooms for everyone who travels in.</p>
+        <div class="events-stats">
+          <div><strong>3</strong><span>Event spaces</span></div>
+          <div><strong>500</strong><span>Guest capacity</span></div>
+          <div><strong>1</strong><span>Dedicated planner</span></div>
+        </div>
+        <a href="#contact" class="btn btn-light" data-enquiry="Event / wedding enquiry">Plan Your Event</a>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="container section-head reveal">
+        <div>
+          <p class="eyebrow">Gallery</p>
+          <h2>A look around</h2>
+        </div>
+      </div>
+      <div class="container gallery-grid reveal" id="galleryGrid">
+        <button type="button" class="g-item g-wide"><img src="images/gallery-1.svg" alt="Hotel exterior" loading="lazy"></button>
+        <button type="button" class="g-item g-tall"><img src="images/gallery-2.svg" alt="Bedroom" loading="lazy"></button>
+        <button type="button" class="g-item"><img src="images/gallery-3.svg" alt="Dining" loading="lazy"></button>
+        <button type="button" class="g-item"><img src="images/gallery-4.svg" alt="Pool" loading="lazy"></button>
+        <button type="button" class="g-item g-tall"><img src="images/gallery-5.svg" alt="Event" loading="lazy"></button>
+        <button type="button" class="g-item g-wide"><img src="images/gallery-6.svg" alt="Grounds" loading="lazy"></button>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Find us</p>
+          <h2>In the heart of Omu-Aran</h2>
+          <p>Easy to reach from Ilorin, Offa and Ado-Ekiti, and in the same town as Landmark University.</p>
+          <dl>
+            <div><dt>Address</dt><dd data-address></dd></div>
+            <div><dt>Reservations</dt><dd><a data-phone-link data-phone-text></a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a data-whatsapp-link target="_blank" rel="noopener">Chat with the front desk</a></dd></div>
+            <div><dt>Email</dt><dd><a data-email-link></a></dd></div>
+            <div><dt>Front desk</dt><dd>Open 24 hours · Check-in 2pm · Check-out 12 noon</dd></div>
+          </dl>
+          <div class="map">
+            <iframe title="Map of Omu-Aran, Kwara State" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Omu-Aran,+Kwara+State,+Nigeria&z=14&output=embed"></iframe>
+          </div>
+        </div>
+
+        <form class="enquiry reveal" id="enquiryForm" novalidate>
+          <h3>Send an enquiry</h3>
+          <p>We reply within the hour, every day.</p>
+          <label class="field"><span>Full name</span><input type="text" name="name" required autocomplete="name"></label>
+          <label class="field"><span>Phone or WhatsApp</span><input type="tel" name="phone" required autocomplete="tel"></label>
+          <label class="field"><span>I'm interested in</span>
+            <select name="topic" id="enquiryTopic">
+              <option>Room reservation</option>
+              <option>Event / wedding enquiry</option>
+              <option>Restaurant reservation</option>
+              <option>Corporate / group rate</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label class="field"><span>Message</span><textarea name="message" rows="4"></textarea></label>
+          <button type="submit" class="btn btn-gold btn-block">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-inner reveal">
+        <div>
+          <h2>Be first to hear</h2>
+          <p>Seasonal offers and event dates, a few times a year.</p>
+        </div>
+        <form id="newsletterForm" novalidate>
+          <input type="email" placeholder="Your email address" aria-label="Email address" required>
+          <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-footer">
+          <span class="logo-text"><strong>Divine Grace</strong><small>Hotel · Omu-Aran</small></span>
+        </div>
+        <p data-address></p>
+      </div>
+      <div>
+        <h4>Hotel</h4>
+        <a href="#stay">Rooms &amp; Suites</a>
+        <a href="#dine">Dining</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <a href="#offers">Offers</a>
+        <a href="#events">Weddings &amp; Events</a>
+        <a href="#booking">Check Availability</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#" data-social="instagram">Instagram</a>
+        <a href="#" data-social="facebook">Facebook</a>
+        <a data-whatsapp-link target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year"></span> Divine Grace Hotel, Omu-Aran.</span>
+      <span>Concept demo — imagery, rates and contact details are placeholders.</span>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile book bar -->
+  <a href="#booking" class="mobile-book btn btn-gold">Book Now</a>
+
+  <!-- ============ BOOKING MODAL ============ -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+      <p class="eyebrow">Your stay</p>
+      <h3 id="modalTitle">Rooms available</h3>
+      <div class="summary" id="bookingSummary"></div>
+      <a class="btn btn-gold btn-block" id="confirmWhatsApp" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+      <button type="button" class="btn btn-outline btn-block" data-close>Change dates</button>
+      <p class="modal-note">No payment needed now. The front desk confirms your room and you pay on arrival.</p>
+    </div>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+    <img alt="" id="lightboxImg">
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

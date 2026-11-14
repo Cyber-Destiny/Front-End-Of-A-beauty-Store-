@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder: Royal Grace Suite">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1d2e"/><stop offset=".55" stop-color="#7b5a6e"/><stop offset="1" stop-color="#f0d6b0"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="420" cy="432" r="342" fill="url(#s)"/>
+<path d="M0 900 L0 558 Q100 600 200 542 Q300 506 400 533 Q500 530 600 547 Q700 617 800 571 Q900 571 1000 583 Q1100 495 1200 572 L1200 900 Z" fill="#2b1d2e" opacity=".35"/>
+<path d="M0 900 L0 666 Q100 625 200 687 Q300 706 400 680 Q500 697 600 660 Q700 618 800 645 Q900 648 1000 650 Q1100 719 1200 669 L1200 900 Z" fill="#2b1d2e" opacity=".5"/>
+<path d="M0 900 L0 783 Q100 753 200 797 Q300 767 400 790 Q500 817 600 776 Q700 790 800 769 Q900 747 1000 774 Q1100 785 1200 788 L1200 900 Z" fill="#2b1d2e" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="423" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Royal Grace Suite</text>
+<text x="600" y="463" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

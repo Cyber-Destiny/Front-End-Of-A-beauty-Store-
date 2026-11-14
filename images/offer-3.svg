@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Placeholder: Long-stay offer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24352b"/><stop offset=".55" stop-color="#5f8a70"/><stop offset="1" stop-color="#efe2c0"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="700" fill="url(#g)"/>
+<circle cx="350" cy="336" r="266" fill="url(#s)"/>
+<path d="M0 700 L0 434 Q83 427 167 416 Q250 483 333 417 Q417 429 500 433 Q583 386 667 450 Q750 452 833 452 Q917 477 1000 437 L1000 700 Z" fill="#24352b" opacity=".35"/>
+<path d="M0 700 L0 518 Q83 530 167 534 Q250 477 333 523 Q417 517 500 507 Q583 560 667 501 Q750 509 833 511 Q917 479 1000 527 L1000 700 Z" fill="#24352b" opacity=".5"/>
+<path d="M0 700 L0 609 Q83 637 167 619 Q250 605 333 610 Q417 582 500 600 Q583 619 667 599 Q750 633 833 607 Q917 592 1000 617 L1000 700 Z" fill="#24352b" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="500" y="329" text-anchor="middle" font-size="37.400000000000006" opacity=".92" font-style="italic">Long-stay offer</text>
+<text x="500" y="363" text-anchor="middle" font-size="14.45" letter-spacing="4.25" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

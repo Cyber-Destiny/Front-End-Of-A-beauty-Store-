@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200" role="img" aria-label="Placeholder: Pool &amp; courtyard">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e3b4a"/><stop offset=".55" stop-color="#2f7f86"/><stop offset="1" stop-color="#f1d9a8"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3d0" stop-opacity=".9"/><stop offset="1" stop-color="#fff3d0" stop-opacity="0"/></radialGradient></defs>
+<rect width="2000" height="1200" fill="url(#g)"/>
+<circle cx="1200" cy="576" r="456" fill="url(#s)"/>
+<path d="M0 1200 L0 744 Q167 699 333 729 Q500 679 667 711 Q833 805 1000 723 Q1167 793 1333 754 Q1500 670 1667 777 Q1833 714 2000 769 L2000 1200 Z" fill="#0e3b4a" opacity=".35"/>
+<path d="M0 1200 L0 888 Q167 917 333 915 Q500 950 667 911 Q833 843 1000 886 Q1167 838 1333 863 Q1500 946 1667 863 Q1833 923 2000 886 L2000 1200 Z" fill="#0e3b4a" opacity=".5"/>
+<path d="M0 1200 L0 1044 Q167 1007 333 1063 Q500 1080 667 1056 Q833 1071 1000 1038 Q1167 1001 1333 1026 Q1500 1028 1667 1030 Q1833 1091 2000 1047 L2000 1200 Z" fill="#0e3b4a" opacity=".7"/>
+<text x="60" y="240" font-size="23.099999999999998" letter-spacing="6.6000000000000005" opacity=".55" fill="#fff" font-family="Arial, sans-serif">PLACEHOLDER · POOL &amp; COURTYARD</text>
+</svg>

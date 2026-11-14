@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder: Gallery — dining">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#40221a"/><stop offset=".55" stop-color="#aa6238"/><stop offset="1" stop-color="#f4d4a0"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="480" cy="432" r="342" fill="url(#s)"/>
+<path d="M0 900 L0 558 Q100 576 200 582 Q300 496 400 565 Q500 556 600 541 Q700 621 800 533 Q900 544 1000 548 Q1100 499 1200 572 L1200 900 Z" fill="#40221a" opacity=".35"/>
+<path d="M0 900 L0 666 Q100 643 200 655 Q300 718 400 676 Q500 675 600 688 Q700 612 800 679 Q900 671 1000 659 Q1100 719 1200 645 L1200 900 Z" fill="#40221a" opacity=".5"/>
+<path d="M0 900 L0 783 Q100 747 200 779 Q300 782 400 792 Q500 819 600 797 Q700 774 800 789 Q900 749 1000 775 Q1100 800 1200 769 L1200 900 Z" fill="#40221a" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="600" y="423" text-anchor="middle" font-size="44" opacity=".92" font-style="italic">Gallery — dining</text>
+<text x="600" y="463" text-anchor="middle" font-size="17" letter-spacing="5" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>

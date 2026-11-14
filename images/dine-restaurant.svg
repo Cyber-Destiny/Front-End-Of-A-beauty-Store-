@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" width="1400" height="1000" role="img" aria-label="Placeholder: Restaurant">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1f14"/><stop offset=".55" stop-color="#a65a2e"/><stop offset="1" stop-color="#f3cf96"/></linearGradient>
+<radialGradient id="s" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1400" height="1000" fill="url(#g)"/>
+<circle cx="979.9999999999999" cy="480" r="380" fill="url(#s)"/>
+<path d="M0 1000 L0 620 Q117 601 233 594 Q350 556 467 615 Q583 656 700 641 Q817 675 933 647 Q1050 570 1167 628 Q1283 578 1400 602 L1400 1000 Z" fill="#3b1f14" opacity=".35"/>
+<path d="M0 1000 L0 740 Q117 748 233 750 Q350 798 467 727 Q583 717 700 716 Q817 688 933 727 Q1050 776 1167 750 Q1283 783 1400 764 L1400 1000 Z" fill="#3b1f14" opacity=".5"/>
+<path d="M0 1000 L0 870 Q117 833 233 873 Q350 891 467 858 Q583 901 700 854 Q817 841 933 865 Q1050 846 1167 880 Q1283 905 1400 886 L1400 1000 Z" fill="#3b1f14" opacity=".7"/>
+<g font-family="Georgia, serif" fill="#fff"><text x="700" y="470" text-anchor="middle" font-size="50.6" opacity=".92" font-style="italic">Restaurant</text>
+<text x="700" y="516" text-anchor="middle" font-size="19.55" letter-spacing="5.75" opacity=".7" font-family="Arial, sans-serif">PLACEHOLDER IMAGE</text></g>
+</svg>
